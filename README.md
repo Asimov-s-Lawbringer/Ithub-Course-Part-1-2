@@ -8,4 +8,5 @@
 - `src/Java_196_hours` — практические задания по курсу Java
 - `src/test` — модульные тесты и контрольные точки
 
-https://i.pinimg.com/originals/8d/c3/2d/8dc32d9f2db3b491124588dd2ab8d16e.gif
+<img width="500" height="699" alt="wintar" src="https://github.com/user-attachments/assets/685e2c07-77d6-411e-8c02-c1ed62bd09aa" />
+

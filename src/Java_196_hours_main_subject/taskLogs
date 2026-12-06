@@ -1,0 +1,1 @@
+Task{task_id=1, label_of_task='Дописать калькулятор', description_of_task='Сделано!', taskStatus=COMPLETED}Task{task_id=2, label_of_task='Доделать эту КТ', description_of_task='В работе', taskStatus=COMPLETED}PriorityTask{task_priority_level=HIGH}

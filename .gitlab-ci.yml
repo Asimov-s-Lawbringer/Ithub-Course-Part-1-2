@@ -1,0 +1,16 @@
+image: maven:3.9.5-eclipse-temurin-17
+
+stages:
+  - build
+  - test
+
+compile_job:
+  stage: build
+  script:
+    - mvn compile
+
+run_tests_job:
+  stage: test
+  script:
+    - mvn test
+

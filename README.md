@@ -7,3 +7,5 @@
 - `src/Docker` — материалы и конфигурации для работы с контейнерами
 - `src/Java_196_hours` — практические задания по курсу Java
 - `src/test` — модульные тесты и контрольные точки
+
+https://i.pinimg.com/originals/8d/c3/2d/8dc32d9f2db3b491124588dd2ab8d16e.gif
